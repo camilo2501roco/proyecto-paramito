@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solar station</title>
+    <link rel="stylesheet" href="style.css" />
+
+   
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+<!-- Poppins variable -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&display=swap" rel="stylesheet">
+
+  </head>
+  <body>
+    <!-- Video de fondo -->
+    <video autoplay muted loop id="background-video">
+      <source src="./Video-153976-817104245_small.mp4" type="video/mp4" />
+      Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- NAVBAR fijo -->
+    <nav id="navbar">
+      <ul>
+        <li><a href="#inicio">start</a></li>
+        <li><a href="#contenido">Content</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#integrantes">Team</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#contactos">Contacts</a></li>
+      </ul>
+    </nav>
+
+    <!-- INICIO -->
+    <section id="inicio">
+      <div class="welcome-box">
+        <div class="image-container">
+          <img src="./Casa1.png" alt="Estación Solar" />
+        </div>
+        <h1>Welcome to the Solar Station</h1>
+        <p>
+          This project is a small scale solar garage made of cardboard. It works
+          with a solar panel that produces energy to turn on a small light bulb.
+          It represents how solar energy can be used to generate light in a
+          clean and eco friendly way.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTENIDO (GRID 3 PANELES) -->
+    <section id="contenido">
+      <div class="content-container">
+        <div class="content-item">
+          <div class="content-box">
+            <img src="./Casa2.png" alt="Step by step" />
+          </div>
+          <p>
+            <strong>Wires:</strong> Connect all the parts of the circuit. They
+            carry electricity from the solar to the battery and then to the
+            bulb.<br />
+            <strong>Capacitor:</strong> Stores energy for a short time. It keeps
+            the current steady and prevents sudden changes, helping the circuit
+            work better.<br />
+            <strong>Bulb holder:</strong> The bulb holder keeps the bulb in
+            place and connects it safely to the circuit. It makes sure the bulb
+            gets electricity correctly.
+          </p>
+        </div>
+
+        <div class="content-item">
+          <div class="content-box">
+            <img src="./Casa3.png" alt="Materials used" />
+          </div>
+          <p>
+            <strong>Light bulb:</strong> The light bulb changes electrical
+            energy into light. In the project, it shows the result of the solar
+            system by lighting up the garage.<br />
+            <strong>Battery:</strong> The battery stores the energy made by the
+            solar panel. It gives electricity to the system even when the sun is
+            not shining.<br />
+            <strong>Diode:</strong> Lets electricity flow in only one direction.
+            In this project, it protects the battery by stopping current from
+            going back into the solar panel at night.
+          </p>
+        </div>
+
+        <div class="content-item">
+          <div class="content-box">
+            <img src="./Casa4.png" alt="Project members" />
+          </div>
+          <p>
+            <strong>Solar panel:</strong> The solar panel converts sunlight into
+            electrical energy. It is the main source of renewable energy in the
+            project and charges the battery to later power the light bulb.<br />
+            <strong>Switch:</strong> The switch controls the flow of electricity
+            in the circuit. It allows us to turn the light bulb on and off
+            without disconnecting the whole system.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="welcome-box">
+        <h2>About the Project</h2>
+        <p>
+          We designed a small-scale solar-powered garage prototype to visualize
+          how renewable energy can be stored and used on demand. The team learned
+          to plan, wire, and present a clean, safe, and efficient circuit using a
+          panel, a battery, a diode, a switch, and a bulb.
+        </p>
+      </div>
+    </section>
+
+    <!-- INTEGRANTES -->
+    <section id="integrantes">
+      <div class="references-grid">
+        <div class="ref-item">
+          <img src="./img1.png" alt="Project start" />
+          <p>
+            OSCAR STIVEN CARVAJAL GONZALES: BUILDER<br />Assembled the cardboard
+            pieces and built the structure of the model.
+          </p>
+        </div>
+        <div class="ref-item">
+          <img src="./img2.png" alt="Step by step" />
+          <p>
+            MARIA DANIELA VANEGAS CARDENAS: ELECTRICAL TECHNICIAN<br />
+            Installed the solar panel, connected the wires, switch, and bulb to
+            make it work.
+          </p>
+        </div>
+        <div class="ref-item">
+          <img src="./img3.png" alt="Materials used" />
+          <p>
+            KELLY JOHANNA ANGARITA ORTEGA: DESIGNER<br />
+            Created the sketch and planned the structure and measurements of the
+            solar garage.
+          </p>
+        </div>
+        <div class="ref-item">
+          <img src="./img4.png" alt="Project members" />
+          <p>
+            KAREN TATIANA GOMEZ PORRA: PROJECT LEADER<br />
+            Organized the group, coordinated the work, and ensured the goals.
+          </p>
+        </div>
+        <div class="ref-item">
+          <img src="./img5.png" alt="Finished project" />
+          <p>
+            JENY CAROLINA TORRES CARVAJAL: PRESENTER<br />
+            Explained the project, its purpose, and its importance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO (vertical) -->
+    <section id="video">
+      <div class="video-section">
+        <div class="video-card">
+          <h2 class="video-title">Project Video</h2>
+          <div class="video-frame">
+            <video
+              id="project-vertical-video"
+              controls
+              playsinline
+              muted
+              preload="metadata"
+              poster="./poster-vertical.jpg"
+            >
+              <!-- Reemplaza por tu ruta -->
+              <source src="/Pag-barichara/VID-20251018-WA0011.mp4" type="video/mp4" />
+              Tu navegador no soporta el elemento de video.
+            </video>
+          </div>
+          <p class="video-caption"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTOS -->
+    <section id="contactos">
+      <div class="contact-bar">
+       
+        <a href="#" class="contact-link">Solar project</a>
+        <a href="#" class="contact-link">Renewable energy</a>
+        <a href="#" class="contact-link">Sustainability</a>
+        <a href="#" class="contact-link">Ecologya</a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+      <p>© 2025 Solar Station — Interdisciplinary Project</p>
+    </footer>
+  </body>
+</html>
